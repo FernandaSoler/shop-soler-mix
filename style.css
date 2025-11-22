@@ -1,0 +1,128 @@
+/* =========================================
+   Shop Soler Mix - Estilos principais
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  display: flex;
+  height: 100vh;
+}
+
+/* === MENU LATERAL === */
+.sidebar {
+  width: 230px;
+  background-color: #6A1B9A;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar .logo {
+  width: 100%;
+  max-width: 180px;
+  margin: 0 auto 25px;
+  display: block;
+}
+
+.sidebar h2 {
+  font-size: 1.4em;
+  margin-bottom: 25px;
+  color: #FFC300;
+  text-align: center;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  display: block;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: #D1C4E9;
+  color: #333;
+}
+
+.sidebar footer {
+  text-align: center;
+  font-size: 0.8em;
+  color: #D1C4E9;
+  margin-top: 20px;
+}
+
+/* === CONTEÚDO PRINCIPAL === */
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #6A1B9A;
+  font-size: 2em;
+  font-weight: 600;
+}
+
+#busca {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 220px;
+  font-size: 0.9em;
+}
+
+#busca:focus {
+  border-color: #6A1B9A;
+  outline: none;
+}
+
+/* === LISTA DE PRODUTOS === */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.produto {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.produto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.produto img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.produto h3 {
+  margin: 10px 0 5px;
+  color: #6A1B9A;
+  font-weight: 600;
+}
